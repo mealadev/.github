@@ -12,6 +12,8 @@ Meala turns scattered binary flight logs (`.bin`, `.ulg`, `.tlog`, `.bbl`) from 
 | :--- | :--- |
 | **[`mealadev/meala`](https://github.com/mealadev/meala)** | Self-hosted Docker Compose platform (`FastAPI` + `PostgreSQL` + `Nginx` multi-log overlay UI) for UAV teams. |
 | **[`mealadev/meala-jupyter`](https://github.com/mealadev/meala-jupyter)** | Local-first Jupyter Notebook & Python toolkit using SQLite and Apache Parquet for offline flight forensics. |
+| **[`mealadev/meala-julia`](https://github.com/mealadev/meala-julia)** | Native Julia GNC, aerospace telemetry analysis, and spectral vibration toolkit. |
+| **[`mealadev/meala-rs`](https://github.com/mealadev/meala-rs)** | Zero-runtime, single-binary Rust CLI and edge ingestion library. |
 | **[`mealadev/.github`](https://github.com/mealadev/.github)** | Organization profile, issue forms, pull request templates, and security policies. |
 
 ---
